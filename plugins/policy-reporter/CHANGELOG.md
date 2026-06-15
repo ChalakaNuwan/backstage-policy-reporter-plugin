@@ -1,5 +1,17 @@
 # @kyverno/backstage-plugin-policy-reporter
 
+## 2.10.0
+
+### Minor Changes
+
+- 880eecc: Backstage version bump to v1.51.1
+
+### Patch Changes
+
+- dbc7557: Fixed a bug where switching environments would retain the previously selected namespace, even if it didn't exist in the new environment.
+- Updated dependencies [880eecc]
+  - @kyverno/backstage-plugin-policy-reporter-common@2.5.0
+
 ## 2.9.0
 
 ### Minor Changes
